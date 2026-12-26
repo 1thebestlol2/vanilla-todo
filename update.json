@@ -1,6 +1,6 @@
 {
-  "versionName": "4.4",
-  "versionCode": 8,
-  "apkUrl": "https://github.com/1thebestlol2/vanilla-todo/releases/download/v4.4/Vanilla.apk",
-  "changelog": "Добавлен нативный календарь с задачами, датой задачи (📅) и темой дня исходя из разделов (Vanilla Land, ЕГЭ, Личное и своих)"
+  "versionName": "5.0",
+  "versionCode": 9,
+  "apkUrl": "https://github.com/1thebestlol2/vanilla-todo/releases/download/v5.0/Vanilla.apk",
+  "changelog": "Тёмный редакционный редизайн (#0D0D0F / #15161A / #262830 / #38BDF8 / CTA #D4AF37): плоские списки 44–48dp без вложенных карточек, фильтры по приоритету и #тегам, горячие клавиши (/ поиск, C новая задача, Space выполнить, J/K выбор)."
 }
