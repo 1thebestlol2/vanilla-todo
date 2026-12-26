@@ -1,0 +1,6 @@
+{
+  "versionName": "4.3",
+  "versionCode": 7,
+  "apkUrl": "https://github.com/1thebestlol2/vanilla-todo/releases/download/v4.3/Vanilla.apk",
+  "changelog": "Исправлена ошибка HTTP 403 при проверке OTA (переход на raw.githubusercontent.com без лимита API)"
+}
