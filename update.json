@@ -1,6 +1,6 @@
 {
-  "versionName": "5.0",
-  "versionCode": 9,
-  "apkUrl": "https://github.com/1thebestlol2/vanilla-todo/releases/download/v5.0/Vanilla.apk",
-  "changelog": "Тёмный редакционный редизайн (#0D0D0F / #15161A / #262830 / #38BDF8 / CTA #D4AF37): плоские списки 44–48dp без вложенных карточек, фильтры по приоритету и #тегам, горячие клавиши (/ поиск, C новая задача, Space выполнить, J/K выбор)."
+  "versionName": "5.1",
+  "versionCode": 10,
+  "apkUrl": "https://github.com/1thebestlol2/vanilla-todo/releases/download/v5.1/Vanilla.apk",
+  "changelog": "Возвращены классические спокойные темы («Шалфей» и др.), жидкое стекло и мягкие округлые кнопки/пилюли в чистом минималистичном виде без лишних рамок и шума. Сохранены приоритеты, #теги и горячие клавиши."
 }
